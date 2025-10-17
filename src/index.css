@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.editor {
+    border: 1px solid #ccc;
+    min-height: 200px;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.btn {
+    @apply px-2 py-1 border rounded hover:bg-gray-100 text-sm font-medium;
+}
